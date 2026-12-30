@@ -1,6 +1,6 @@
 cask "fmgr" do
-  version "1.0.0"
-  sha256 "c4a92df45c9335c34d7cc5d553fc092450fd856af954b957ebbff3e5cd94a2a1"
+  version "1.0.1"
+  sha256 "272d3c80f55a9272682f903a258194e3b88f51c3a8f14c4d74ea4106a54141b4"
 
   url "https://github.com/hgwk/fmgr/releases/download/v#{version}/fmgr-#{version}-arm64.zip"
   name "fmgr"
@@ -15,9 +15,5 @@ cask "fmgr" do
 
   caveats <<~EOS
     fmgr needs macOS 14.2 or later.
-
-    It is not notarized by Apple, so macOS blocks it the first time.
-    Open it once, then press Open Anyway in System Settings > Privacy & Security.
-    Do this before using the fmgr command, which waits without an answer until then.
   EOS
 end
