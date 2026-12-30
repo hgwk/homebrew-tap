@@ -8,7 +8,7 @@ cask "mdwn" do
   homepage "https://github.com/hgwk/mdwn"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "MDWN.app"
   binary "#{appdir}/MDWN.app/Contents/MacOS/MDWN", target: "mdwn"
@@ -16,5 +16,6 @@ cask "mdwn" do
   caveats <<~EOS
     MDWN is not notarized by Apple, so macOS blocks it the first time.
     Open it once, then press Open Anyway in System Settings > Privacy & Security.
+    Do this before using the mdwn command, which waits without an answer until then.
   EOS
 end
