@@ -1,6 +1,6 @@
 cask "fmgr" do
-  version "1.0.1"
-  sha256 "272d3c80f55a9272682f903a258194e3b88f51c3a8f14c4d74ea4106a54141b4"
+  version "1.0.2"
+  sha256 "1aed21ea9faf8ca41074dbf8a275ef779ca38b83ac45d7affe7172b67013f8f8"
 
   url "https://github.com/hgwk/fmgr/releases/download/v#{version}/fmgr-#{version}-arm64.zip"
   name "fmgr"
